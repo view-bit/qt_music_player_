@@ -1,0 +1,19 @@
+<RCC>
+    <qresource prefix="/">
+        <file>Icon/music.png</file>
+        <file>Icon/next.png</file>
+        <file>Icon/order.png</file>
+        <file>Icon/paly.png</file>
+        <file>Icon/prev.png</file>
+        <file>Icon/random.png</file>
+        <file>Icon/stop.png</file>
+        <file>image/back.jpg</file>
+        <file>image/back1.jpg</file>
+        <file>Icon/repeat2.png</file>
+        <file>Icon/music_title.png</file>
+        <file>Icon/play2.png</file>
+        <file>Icon/stop2.png</file>
+        <file>Icon/next2.png</file>
+        <file>Icon/prev2.png</file>
+    </qresource>
+</RCC>
